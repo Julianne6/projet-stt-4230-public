@@ -1,12 +1,16 @@
 ---
-title: "Évolution de la qualité de l'air et du cancer"
-filters:
-  - shinylive
+title: "Évolution de la qualité de l'air et du cancer du poumon"
+format:
+  html:
+    page-layout: full
+    margin: 0px
 ---
+**Note importante concernant les données sur le cancer du poumon pour l'année 2025:**\
+Il s'agit du taux d'incidence *projeté* du cancer du poumon, et non du taux d'incidence réel. Le taux d'incidence réel n'est pas disponible pour l'année 2025.
 
-
-
-```{r}
-
-
-```
+<iframe
+  src="https://01a24894-15ec-98d9-a2e3-a868bd70479c.share.connect.posit.cloud"
+  width=100%
+  height="900"
+  frameborder="0">
+</iframe>
