@@ -1,4 +1,31 @@
+---
+title: "Page principale"
+format: 
+  html:
+    theme: darkly
+---
 
+# Évolution de la qualité de l'air au Québec
 
+Bienvenu(e)s! Sur ce site, vous trouverez différents onglets donnant des informations sur l'indice de la qualité de l'air (iqa) dans les différentes régions du Québec de 2015 à 2025. Vous trouverez des graphiques montrant l'évolution de la qualité de l'air au fil des ans et une carte interactive sur laquelle vous pouvez voir les informations sur la qualité de l'air dans les différentes stations qui enregistrent ces informations. Des données sur le cancer du poumon sont également présentes: un code d'accès est nécessaire pour accéder à cette page.
 
+## Faits saillants
+
+* Entre 2015 et 2025, c'est en 2023 que l'indice de la qualité de l'air moyen était le plus élevé. Durant cette année-là, l'iqa a atteint une valeur maximale de 2290 (ce qui représente la valeur la plus élevée enregistrée durant cette période de 10 ans) et la proportion de temps durant laquelle l'iqa était mauvais pendant l'année était 2 à 5 fois plus élevée qu'avant 2022.
+
+* Voici le top 5 des journées avec l'indice de la qualité de l'air le plus mauvais: 
+  + le 30 juin 2023 (iqa maximal de 2290) 
+  + le 4 avril 2021 (iqa maximal de 2183) 
+  + le 26 juin 2023 (iqa maximal de 1989) 
+  + le 13 juillet 2023 (iqa maximal de 1987) 
+  + le 14 juillet 2023 (iqa maximal de 1587) 
+    - Parmi ces 5 journées, 4 sont en 2023.
+
+* Entre 2015 et 2025, il y a eu 12 journées durant lesquelles l'indice de la qualité de l'air a atteint une valeur de plus de 1000. Parmi ces 12 journées, 9 sont en 2023.
+
+* La station ayant enregistré la pire valeur d'iqa (2290) se trouve dans la région administrative du Nord-du-Québec. Cette station se trouve plus précisément dans la municipalité de Eeyou Istchee Baie-James, un territoire majoritairement forestier, et elle a enregistré pendant 6 journées un iqa ayant atteint une valeur maximale au-dessus de 1000.
+
+* C'est en Abitibi-Témiscamingue que l'on retrouve la proportion de temps la plus élevée où l'indice de la qualité de l'air est mauvais. Ce sont 149441 personnes qui vivent dans cette région en 2025.
+
+* Malgré les quelques chiffres un peu plus critiques, la qualité de l'air au Québec est en général très bonne! En effet, l'iqa dans la province de Québec est bon 88% du temps et en dessous du seuil mauvais 99% du temps!
 
