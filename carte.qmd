@@ -104,13 +104,14 @@ server <- function(input, output, session) {
         lng = ~longitude,
         popup = ~sprintf(
           paste0(
+            "ID station: %s<br>",
             "Latitude : %.3f<br>",
             "Longitude : %.3f<br>",
             "Proportion IQA bon : %.3f<br>",
             "Min. : %.2f<br>",
             "Max. : %.2f"
           ),
-          latitude, longitude, prop_heure_bon, min_iqa, max_iqa
+          id_station, latitude, longitude, prop_heure_bon, min_iqa, max_iqa
         ),
         label = ~sprintf(
             "région: %s, IQA moyen: %.2f", 

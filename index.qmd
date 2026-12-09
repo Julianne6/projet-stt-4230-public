@@ -1,11 +1,7 @@
 ---
-title: "Page principale"
-format: 
-  html:
-    theme: darkly
+title: "Évolution de la qualité de l'air au Québec"
+format: html
 ---
-
-# Évolution de la qualité de l'air au Québec
 
 Bienvenu(e)s! Sur ce site, vous trouverez différents onglets donnant des informations sur l'indice de la qualité de l'air (iqa) dans les différentes régions du Québec de 2015 à 2025. Vous trouverez des graphiques montrant l'évolution de la qualité de l'air au fil des ans et une carte interactive sur laquelle vous pouvez voir les informations sur la qualité de l'air dans les différentes stations qui enregistrent ces informations. Des données sur le cancer du poumon sont également présentes: un code d'accès est nécessaire pour accéder à cette page.
 
